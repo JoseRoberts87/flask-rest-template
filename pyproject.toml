@@ -13,6 +13,8 @@ flask-swagger-ui = "^4.11.1"
 marshmallow-sqlalchemy = "^0.28.1"
 Flask-Migrate = "^3.1.0"
 flask-apispec = "^0.11.4"
+Pillow = "^9.2.0"
+gunicorn = "^20.1.0"
 
 [tool.poetry.dev-dependencies]
 black = "^22.6.0"
@@ -23,6 +25,11 @@ pre-commit = "^2.20.0"
 coverage = "^6.4.4"
 pylint = "^2.15.0"
 pytest-cov = "^3.0.0"
+
+[tool.pytest.ini_options]
+pythonpath = [
+  ".", "src"
+]
 
 [build-system]
 requires = ["poetry-core>=1.0.0"]
