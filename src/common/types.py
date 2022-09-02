@@ -33,5 +33,10 @@ class FriendsResponseSchema(Schema):
 
 
 class SimpleRequestSchema(Schema):
-    api_type = fields.String(
+    message = fields.String(
         required=True)
+
+
+# @file_plugin.map_to_openapi_type('file', None)
+class FileField(fields.Raw):
+    pass
